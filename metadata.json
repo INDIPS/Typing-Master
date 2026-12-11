@@ -1,0 +1,6 @@
+{
+  "name": "Keycraft",
+  "description": "Ultra-low-latency typing speed and coding practice workstation with syntax-aware code drills, adaptive weak-key training, and real-time telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

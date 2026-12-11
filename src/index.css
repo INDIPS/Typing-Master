@@ -1,0 +1,302 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="tokyo-night"] {
+  --kc-bg: #1a1b26;
+  --kc-bg-elevated: #202231;
+  --kc-surface: #24283b;
+  --kc-surface-hover: #2c3149;
+  --kc-border: #333954;
+  --kc-border-subtle: rgba(122, 162, 247, 0.14);
+  --kc-text: #c0caf5;
+  --kc-text-strong: #e4e9ff;
+  --kc-text-muted: #7882ad;
+  --kc-text-dim: #565f89;
+  --kc-accent: #7aa2f7;
+  --kc-accent-fg: #131521;
+  --kc-caret: #7aa2f7;
+  --kc-correct: #e4e9ff;
+  --kc-error: #f7768e;
+  --kc-error-bg: rgba(247, 118, 142, 0.18);
+  --kc-success: #9ece6a;
+  --kc-warning: #e0af68;
+  --kc-indent-guide: rgba(86, 95, 137, 0.35);
+
+  /* Syntax colors (full saturation when typed) */
+  --syn-plain: #c0caf5;
+  --syn-keyword: #bb9af7;
+  --syn-string: #9ece6a;
+  --syn-comment: #6b749e;
+  --syn-operator: #89ddff;
+  --syn-type: #2ac3de;
+  --syn-number: #ff9e64;
+  --syn-function: #7aa2f7;
+  --syn-punctuation: #a9b1d6;
+
+  /* Syntax colors (dimmed when untyped) */
+  --syn-plain-dim: rgba(192, 202, 245, 0.38);
+  --syn-keyword-dim: rgba(187, 154, 247, 0.44);
+  --syn-string-dim: rgba(158, 206, 106, 0.42);
+  --syn-comment-dim: rgba(107, 116, 158, 0.42);
+  --syn-operator-dim: rgba(137, 221, 255, 0.44);
+  --syn-type-dim: rgba(42, 195, 222, 0.44);
+  --syn-number-dim: rgba(255, 158, 100, 0.44);
+  --syn-function-dim: rgba(122, 162, 247, 0.44);
+  --syn-punctuation-dim: rgba(169, 177, 214, 0.38);
+
+  /* Keyboard finger zones */
+  --finger-pinky: rgba(247, 118, 142, 0.22);
+  --finger-ring: rgba(255, 158, 100, 0.22);
+  --finger-middle: rgba(224, 175, 104, 0.22);
+  --finger-index: rgba(158, 206, 106, 0.22);
+  --finger-thumb: rgba(122, 162, 247, 0.22);
+}
+
+[data-theme="monokai-pro"] {
+  --kc-bg: #2d2a2e;
+  --kc-bg-elevated: #343036;
+  --kc-surface: #3b373e;
+  --kc-surface-hover: #46414a;
+  --kc-border: #524d56;
+  --kc-border-subtle: rgba(255, 216, 102, 0.16);
+  --kc-text: #fcfcfa;
+  --kc-text-strong: #ffffff;
+  --kc-text-muted: #9b989d;
+  --kc-text-dim: #727072;
+  --kc-accent: #ffd866;
+  --kc-accent-fg: #221f22;
+  --kc-caret: #ffd866;
+  --kc-correct: #fcfcfa;
+  --kc-error: #ff6188;
+  --kc-error-bg: rgba(255, 97, 136, 0.2);
+  --kc-success: #a9dc76;
+  --kc-warning: #fc9867;
+  --kc-indent-guide: rgba(114, 112, 114, 0.4);
+
+  --syn-plain: #fcfcfa;
+  --syn-keyword: #ff6188;
+  --syn-string: #ffd866;
+  --syn-comment: #858287;
+  --syn-operator: #ff6188;
+  --syn-type: #78dce8;
+  --syn-number: #ab9df2;
+  --syn-function: #a9dc76;
+  --syn-punctuation: #c1c0c0;
+
+  --syn-plain-dim: rgba(252, 252, 250, 0.36);
+  --syn-keyword-dim: rgba(255, 97, 136, 0.45);
+  --syn-string-dim: rgba(255, 216, 102, 0.42);
+  --syn-comment-dim: rgba(133, 130, 135, 0.42);
+  --syn-operator-dim: rgba(255, 97, 136, 0.44);
+  --syn-type-dim: rgba(120, 220, 232, 0.44);
+  --syn-number-dim: rgba(171, 157, 242, 0.45);
+  --syn-function-dim: rgba(169, 220, 118, 0.44);
+  --syn-punctuation-dim: rgba(193, 192, 192, 0.36);
+
+  --finger-pinky: rgba(255, 97, 136, 0.22);
+  --finger-ring: rgba(252, 152, 103, 0.22);
+  --finger-middle: rgba(255, 216, 102, 0.22);
+  --finger-index: rgba(169, 220, 118, 0.22);
+  --finger-thumb: rgba(120, 220, 232, 0.22);
+}
+
+[data-theme="gruvbox-dark"] {
+  --kc-bg: #282828;
+  --kc-bg-elevated: #2e2c2b;
+  --kc-surface: #3c3836;
+  --kc-surface-hover: #4a4441;
+  --kc-border: #504945;
+  --kc-border-subtle: rgba(250, 189, 47, 0.16);
+  --kc-text: #ebdbb2;
+  --kc-text-strong: #fbf1c7;
+  --kc-text-muted: #a89984;
+  --kc-text-dim: #7c6f64;
+  --kc-accent: #fabd2f;
+  --kc-accent-fg: #1d2021;
+  --kc-caret: #fabd2f;
+  --kc-correct: #fbf1c7;
+  --kc-error: #fb4934;
+  --kc-error-bg: rgba(251, 73, 52, 0.22);
+  --kc-success: #b8bb26;
+  --kc-warning: #fe8019;
+  --kc-indent-guide: rgba(124, 111, 100, 0.42);
+
+  --syn-plain: #ebdbb2;
+  --syn-keyword: #fb4934;
+  --syn-string: #b8bb26;
+  --syn-comment: #928374;
+  --syn-operator: #fe8019;
+  --syn-type: #fabd2f;
+  --syn-number: #d3869b;
+  --syn-function: #8ec07c;
+  --syn-punctuation: #d5c4a1;
+
+  --syn-plain-dim: rgba(235, 219, 178, 0.36);
+  --syn-keyword-dim: rgba(251, 73, 52, 0.44);
+  --syn-string-dim: rgba(184, 187, 38, 0.42);
+  --syn-comment-dim: rgba(146, 131, 116, 0.42);
+  --syn-operator-dim: rgba(254, 128, 25, 0.44);
+  --syn-type-dim: rgba(250, 189, 47, 0.44);
+  --syn-number-dim: rgba(211, 134, 155, 0.45);
+  --syn-function-dim: rgba(142, 192, 124, 0.44);
+  --syn-punctuation-dim: rgba(213, 196, 161, 0.36);
+
+  --finger-pinky: rgba(251, 73, 52, 0.22);
+  --finger-ring: rgba(254, 128, 25, 0.22);
+  --finger-middle: rgba(250, 189, 47, 0.22);
+  --finger-index: rgba(184, 187, 38, 0.22);
+  --finger-thumb: rgba(131, 165, 152, 0.22);
+}
+
+[data-theme="paper-light"] {
+  --kc-bg: #f8f7f4;
+  --kc-bg-elevated: #ffffff;
+  --kc-surface: #efede8;
+  --kc-surface-hover: #e5e2db;
+  --kc-border: #d8d4cb;
+  --kc-border-subtle: rgba(37, 99, 235, 0.14);
+  --kc-text: #22201d;
+  --kc-text-strong: #11100e;
+  --kc-text-muted: #5c5952;
+  --kc-text-dim: #8a867c;
+  --kc-accent: #2563eb;
+  --kc-accent-fg: #ffffff;
+  --kc-caret: #2563eb;
+  --kc-correct: #11100e;
+  --kc-error: #dc2626;
+  --kc-error-bg: rgba(220, 38, 38, 0.14);
+  --kc-success: #15803d;
+  --kc-warning: #b45309;
+  --kc-indent-guide: rgba(138, 134, 124, 0.35);
+
+  --syn-plain: #1c1b19;
+  --syn-keyword: #7c3aed;
+  --syn-string: #15803d;
+  --syn-comment: #78756e;
+  --syn-operator: #0369a1;
+  --syn-type: #b45309;
+  --syn-number: #c2410c;
+  --syn-function: #2563eb;
+  --syn-punctuation: #47453f;
+
+  --syn-plain-dim: rgba(28, 27, 25, 0.36);
+  --syn-keyword-dim: rgba(124, 58, 237, 0.44);
+  --syn-string-dim: rgba(21, 128, 61, 0.44);
+  --syn-comment-dim: rgba(120, 117, 110, 0.44);
+  --syn-operator-dim: rgba(3, 105, 161, 0.45);
+  --syn-type-dim: rgba(180, 83, 9, 0.45);
+  --syn-number-dim: rgba(194, 65, 12, 0.44);
+  --syn-function-dim: rgba(37, 99, 235, 0.45);
+  --syn-punctuation-dim: rgba(71, 69, 63, 0.38);
+
+  --finger-pinky: rgba(220, 38, 38, 0.12);
+  --finger-ring: rgba(234, 88, 12, 0.12);
+  --finger-middle: rgba(202, 138, 4, 0.13);
+  --finger-index: rgba(22, 163, 74, 0.12);
+  --finger-thumb: rgba(37, 99, 235, 0.12);
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--kc-bg);
+    color: var(--kc-text);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 180ms ease, color 180ms ease;
+  }
+
+  .font-mono-code {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-variant-ligatures: none;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Hardware-accelerated smooth caret */
+.kc-caret {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  will-change: transform;
+  transition: transform 65ms cubic-bezier(0.2, 0.9, 0.3, 1), width 65ms ease, height 65ms ease;
+  background-color: var(--kc-caret);
+  z-index: 10;
+}
+
+.kc-caret-blink {
+  animation: kcCaretBlink 1.05s ease-in-out infinite;
+}
+
+@keyframes kcCaretBlink {
+  0%, 48% {
+    opacity: 1;
+  }
+  52%, 100% {
+    opacity: 0.18;
+  }
+}
+
+.kc-strict-shake {
+  animation: kcStrictShake 160ms ease-in-out;
+}
+
+@keyframes kcStrictShake {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  25% {
+    transform: translate3d(-3px, 0, 0);
+  }
+  75% {
+    transform: translate3d(3px, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kc-caret {
+    transition: none;
+  }
+  .kc-caret-blink {
+    animation: none;
+  }
+  .kc-strict-shake {
+    animation: none;
+  }
+}
+
+/* Token classes for 1:1 character syntax coloring */
+.tok-plain-dim { color: var(--syn-plain-dim); }
+.tok-keyword-dim { color: var(--syn-keyword-dim); }
+.tok-string-dim { color: var(--syn-string-dim); }
+.tok-comment-dim { color: var(--syn-comment-dim); font-style: italic; }
+.tok-operator-dim { color: var(--syn-operator-dim); }
+.tok-type-dim { color: var(--syn-type-dim); }
+.tok-number-dim { color: var(--syn-number-dim); }
+.tok-function-dim { color: var(--syn-function-dim); }
+.tok-punctuation-dim { color: var(--syn-punctuation-dim); }
+
+.tok-plain-ok { color: var(--syn-plain); }
+.tok-keyword-ok { color: var(--syn-keyword); }
+.tok-string-ok { color: var(--syn-string); }
+.tok-comment-ok { color: var(--syn-comment); font-style: italic; }
+.tok-operator-ok { color: var(--syn-operator); }
+.tok-type-ok { color: var(--syn-type); }
+.tok-number-ok { color: var(--syn-number); }
+.tok-function-ok { color: var(--syn-function); }
+.tok-punctuation-ok { color: var(--syn-punctuation); }
+
+.tok-err {
+  color: var(--kc-error);
+  background-color: var(--kc-error-bg);
+  border-radius: 2px;
+}
+
+.tok-auto-indent {
+  color: var(--kc-indent-guide);
+}
